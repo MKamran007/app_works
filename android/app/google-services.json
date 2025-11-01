@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "802257216583",
+    "firebase_url": "https://app-works-e5fa7-default-rtdb.firebaseio.com",
+    "project_id": "app-works-e5fa7",
+    "storage_bucket": "app-works-e5fa7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802257216583:android:8aa007e22c89924d3dfd62",
+        "android_client_info": {
+          "package_name": "com.app.works"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHRQ3JFlkzdyElOY6043M7BNqq7gulfyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802257216583:android:5cac705cb9d92d783dfd62",
+        "android_client_info": {
+          "package_name": "com.appworks.glamandglow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHRQ3JFlkzdyElOY6043M7BNqq7gulfyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
